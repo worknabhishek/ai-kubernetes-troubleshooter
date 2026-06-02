@@ -1,0 +1,32 @@
+# Python
+
+venv/
+**pycache**/
+*.pyc
+
+# Environment Variables
+
+.env
+
+# Node
+
+node_modules/
+dist/
+
+# macOS
+
+.DS_Store
+
+# VS Code
+
+.vscode/
+
+# Logs
+
+*.log
+
+# Build Artifacts
+
+build/
+coverage/
+
